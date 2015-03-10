@@ -1,0 +1,1 @@
+Set permissions for all files and directories: http://z9.io/2013/11/05/fix-file-644-directory-775-permissions-linux-easily/
