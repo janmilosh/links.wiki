@@ -1,12 +1,8 @@
-# Documentation:
+Documentation: http://golang.org/
 
-http://golang.org/
+Set up project: https://golang.org/doc/code.html#GOPATH
 
-## Set up project:
-
-https://golang.org/doc/code.html#GOPATH
-
-# Online books:
+##### Online books:
 
 http://www.golang-book.com
 
