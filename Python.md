@@ -11,3 +11,5 @@ Quick Python (have hardcopy and pdf - iPad)
 ##### Django references:
 
 [Executing Python scripts from Django shell - Stack Overflow](http://stackoverflow.com/questions/16853649/executing-python-script-from-django-shell) (including running scripts with manage.py).
+
+[Django dumpdata and loaddata](https://coderwall.com/p/mvsoyg/django-dumpdata-and-loaddata)
