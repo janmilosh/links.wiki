@@ -6,3 +6,9 @@ Set up project: https://golang.org/doc/code.html#GOPATH
 
 http://www.golang-book.com
 
+##### Videos:
+
+https://gophercasts.io/
+
+http://www.metacasts.tv/casts
+
