@@ -6,6 +6,8 @@ Set up project: https://golang.org/doc/code.html#GOPATH
 
 http://www.golang-book.com
 
+http://www.golangbootcamp.com/book
+
 ##### Videos:
 
 https://gophercasts.io/
