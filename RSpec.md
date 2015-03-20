@@ -1,0 +1,1 @@
+An RSpec cheatsheet in a gist: https://gist.github.com/dnagir/663876
