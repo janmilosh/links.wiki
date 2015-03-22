@@ -14,3 +14,6 @@ https://gophercasts.io/
 
 http://www.metacasts.tv/casts
 
+##### Lots of stuff on Reddit:
+
+http://www.reddit.com/r/golang/comments/1kqihe/planning_to_teach_myself_go_on_a_plane_tomorrow/
