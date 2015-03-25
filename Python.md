@@ -1,3 +1,7 @@
+##### Talk on classes (must watch):
+
+https://www.youtube.com/watch?v=HTLu2DFOdTg
+
 ##### Online books:
 
 http://www.diveintopython3.net/
