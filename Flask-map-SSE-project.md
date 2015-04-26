@@ -11,3 +11,9 @@
 #####[Pushing updates in real-time with Server-Sent Events](http://www.eriwen.com/javascript/server-sent-events/), Ruby example, talks about problems with Heroku
 
 #####[Building Real-Time Web Applications with Server-Sent Events](http://tx.pignata.com/2012/10/building-real-time-web-applications-with-server-sent-events.html), very in-depth article (Ruby)
+
+#####[blogpost on gevent and threads](http://blog.pythonisito.com/2012/07/introduction-to-gevent.html)
+
+#####[more on gevent and threads (second post)](http://blog.pythonisito.com/2012/07/gevent-threads-and-benchmarks.html)
+
+#####[yet more gevent comparing wsgi and pywsgi (building web applications)](http://blog.pythonisito.com/2012/08/building-web-applications-with-gevents.html) uses ```curl -v``` to get headers
