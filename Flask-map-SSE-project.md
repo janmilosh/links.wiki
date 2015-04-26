@@ -16,4 +16,6 @@
 
 #####[more on gevent and threads (second post)](http://blog.pythonisito.com/2012/07/gevent-threads-and-benchmarks.html)
 
-#####[yet more gevent comparing wsgi and pywsgi (building web applications)](http://blog.pythonisito.com/2012/08/building-web-applications-with-gevents.html) uses ```curl -v``` to get headers
+#####[yet more gevent comparing wsgi and pywsgi (building web applications)](http://blog.pythonisito.com/2012/08/building-web-applications-with-gevents.html)
+
+use ```curl -v``` to get headers
