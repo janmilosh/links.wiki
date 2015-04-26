@@ -9,3 +9,5 @@
 #####[Chat application using Redis pubsub](https://github.com/jakubroztocil/chat)
 
 #####[Pushing updates in real-time with Server-Sent Events](http://www.eriwen.com/javascript/server-sent-events/), Ruby example, talks about problems with Heroku
+
+#####[Building Real-Time Web Applications with Server-Sent Events](http://tx.pignata.com/2012/10/building-real-time-web-applications-with-server-sent-events.html), very in-depth article (Ruby)
