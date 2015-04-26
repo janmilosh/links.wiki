@@ -1,5 +1,7 @@
 Putting Server Side Events on the map with Flask
 
+cities in Ohio: http://www.theus50.com/ohio/cities.php
+
 #####[Mozilla article on SSE](https://developer.mozilla.org/en-US/docs/Server-sent_events/Using_server-sent_events)
 
 #####[Flasky app on github](https://github.com/miguelgrinberg/flasky), code for Flask book
