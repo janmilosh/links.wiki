@@ -21,3 +21,7 @@ Quick Python (have hardcopy and pdf - iPad)
 ##### Subprocess module:
 
 https://www.youtube.com/watch?v=wbM-BkAqxWM
+
+##### Pandas to optimize a road trip
+
+http://nbviewer.ipython.org/github/rhiever/Data-Analysis-and-Machine-Learning-Projects/blob/master/optimal-road-trip/Computing%20the%20optimal%20road%20trip%20across%20the%20U.S..ipynb
