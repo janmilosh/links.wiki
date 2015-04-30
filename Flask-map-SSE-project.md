@@ -2,6 +2,10 @@ Putting Server Side Events on the map with Flask
 
 cities in Ohio: http://www.theus50.com/ohio/cities.php
 
+#####[All about blueprints for organizing Flask](http://flask.pocoo.org/docs/0.10/blueprints/#)
+
+#####[The official Flask tutorial](http://flask.pocoo.org/docs/0.10/tutorial/)
+
 #####[D3.js click event example](http://jsfiddle.net/janmilosh/udd84mkk/2/)
 
 #####[D3.js click event documentation](https://github.com/mbostock/d3/wiki/Selections#d3_mouse)
