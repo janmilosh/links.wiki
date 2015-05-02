@@ -8,6 +8,8 @@ Putting Server Side Events on the map with Flask
 
 <hr>
 
+[Explore Flask book](https://exploreflask.com/)
+
 [Implement server push in flask framework slides](http://www.slideshare.net/HuangChiChia/implement-server-push-in-flask-framework?qid=255a1431-1f64-49dd-84b7-96614e304910&v=qf1&b=&from_search=2)
 
 [Good general SSE tutorial](http://www.html5rocks.com/en/tutorials/eventsource/basics/)
