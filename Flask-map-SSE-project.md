@@ -12,36 +12,34 @@ Putting Server Side Events on the map with Flask
 
 [Good general SSE tutorial](http://www.html5rocks.com/en/tutorials/eventsource/basics/)
 
+[All about blueprints for organizing Flask](http://flask.pocoo.org/docs/0.10/blueprints/#)
 
+[The official Flask tutorial](http://flask.pocoo.org/docs/0.10/tutorial/)
 
-#####[All about blueprints for organizing Flask](http://flask.pocoo.org/docs/0.10/blueprints/#)
+[D3.js click event example](http://jsfiddle.net/janmilosh/udd84mkk/2/)
 
-#####[The official Flask tutorial](http://flask.pocoo.org/docs/0.10/tutorial/)
+[D3.js click event documentation](https://github.com/mbostock/d3/wiki/Selections#d3_mouse)
 
-#####[D3.js click event example](http://jsfiddle.net/janmilosh/udd84mkk/2/)
+[Superhero icons](http://superheroicons.com/)
 
-#####[D3.js click event documentation](https://github.com/mbostock/d3/wiki/Selections#d3_mouse)
+[Mozilla article on SSE](https://developer.mozilla.org/en-US/docs/Server-sent_events/Using_server-sent_events)
 
-#####[Superhero icons](http://superheroicons.com/)
+[Flasky app on github](https://github.com/miguelgrinberg/flasky), code for Flask book
 
-#####[Mozilla article on SSE](https://developer.mozilla.org/en-US/docs/Server-sent_events/Using_server-sent_events)
+[Flask SSE](https://github.com/DazWorrall/flask-sse)
 
-#####[Flasky app on github](https://github.com/miguelgrinberg/flasky), code for Flask book
+[How to implement server push in flask framework?](http://peter-hoffmann.com/stackoverflow/12236019.html)
 
-#####[Flask SSE](https://github.com/DazWorrall/flask-sse)
+[Chat application using Redis pubsub](https://github.com/jakubroztocil/chat)
 
-#####[How to implement server push in flask framework?](http://peter-hoffmann.com/stackoverflow/12236019.html)
+[Pushing updates in real-time with Server-Sent Events](http://www.eriwen.com/javascript/server-sent-events/), Ruby example, talks about problems with Heroku
 
-#####[Chat application using Redis pubsub](https://github.com/jakubroztocil/chat)
+[Building Real-Time Web Applications with Server-Sent Events](http://tx.pignata.com/2012/10/building-real-time-web-applications-with-server-sent-events.html), very in-depth article (Ruby)
 
-#####[Pushing updates in real-time with Server-Sent Events](http://www.eriwen.com/javascript/server-sent-events/), Ruby example, talks about problems with Heroku
+[blogpost on gevent and threads](http://blog.pythonisito.com/2012/07/introduction-to-gevent.html)
 
-#####[Building Real-Time Web Applications with Server-Sent Events](http://tx.pignata.com/2012/10/building-real-time-web-applications-with-server-sent-events.html), very in-depth article (Ruby)
+[more on gevent and threads (second post)](http://blog.pythonisito.com/2012/07/gevent-threads-and-benchmarks.html)
 
-#####[blogpost on gevent and threads](http://blog.pythonisito.com/2012/07/introduction-to-gevent.html)
-
-#####[more on gevent and threads (second post)](http://blog.pythonisito.com/2012/07/gevent-threads-and-benchmarks.html)
-
-#####[yet more gevent comparing wsgi and pywsgi (building web applications)](http://blog.pythonisito.com/2012/08/building-web-applications-with-gevents.html)
+[yet more gevent comparing wsgi and pywsgi (building web applications)](http://blog.pythonisito.com/2012/08/building-web-applications-with-gevents.html)
 
 use ```curl -v``` to get headers
