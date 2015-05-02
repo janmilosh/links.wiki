@@ -1,6 +1,12 @@
 Putting Server Side Events on the map with Flask
 
-cities in Ohio: http://www.theus50.com/ohio/cities.php
+####Deployment related:
+
+[Slideshow, talks about blocking serving with Gunicorn](http://www.slideshare.net/cppgohan/flask-with-serversent-event)
+
+[Running Flask with Gunicorn: blog post](http://www.capsunlock.net/2011/04/running-flask-with-gunicorn.html)
+
+[Good general SSE tutorial](http://www.html5rocks.com/en/tutorials/eventsource/basics/)
 
 #####[All about blueprints for organizing Flask](http://flask.pocoo.org/docs/0.10/blueprints/#)
 
