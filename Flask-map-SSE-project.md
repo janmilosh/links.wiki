@@ -2,11 +2,17 @@ Putting Server Side Events on the map with Flask
 
 ####Deployment related:
 
-[Slideshow, talks about blocking serving with Gunicorn](http://www.slideshare.net/cppgohan/flask-with-serversent-event)
+[Slideshow, talks about blocking and serving with Gunicorn](http://www.slideshare.net/cppgohan/flask-with-serversent-event)
 
 [Running Flask with Gunicorn: blog post](http://www.capsunlock.net/2011/04/running-flask-with-gunicorn.html)
 
+<hr>
+
+[Implement server push in flask framework slides](http://www.slideshare.net/HuangChiChia/implement-server-push-in-flask-framework?qid=255a1431-1f64-49dd-84b7-96614e304910&v=qf1&b=&from_search=2)
+
 [Good general SSE tutorial](http://www.html5rocks.com/en/tutorials/eventsource/basics/)
+
+
 
 #####[All about blueprints for organizing Flask](http://flask.pocoo.org/docs/0.10/blueprints/#)
 
