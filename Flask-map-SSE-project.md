@@ -8,9 +8,11 @@ Putting Server Side Events on the map with Flask
 
 [Stack Overflow on running gevent in production](http://stackoverflow.com/questions/11017699/how-to-run-gevent-in-production)
 
-<hr>
-
 [Simple Flask-SSE code example](http://mike.depalatis.net/flask-and-server-sent-events.html)
+
+[The above project on github](https://github.com/mivade/flask-sse-demo/blob/master/sse.py)
+
+<hr>
 
 [Explore Flask book](https://exploreflask.com/)
 
