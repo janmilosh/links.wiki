@@ -48,4 +48,6 @@ Putting Server Side Events on the map with Flask
 
 [yet more gevent comparing wsgi and pywsgi (building web applications)](http://blog.pythonisito.com/2012/08/building-web-applications-with-gevents.html)
 
+[Interesting D3.js map video](https://youtu.be/Dsxd8Yz3fmI)
+
 use ```curl -v``` to get headers
