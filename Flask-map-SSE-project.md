@@ -12,6 +12,8 @@ Putting Server Side Events on the map with Flask
 
 [Thirty minute app, deployed to EC2](https://github.com/jsh2134/thirty-min-app)
 
+[Deploying a Django app to Amazon AWS with Nginx, Gunicorn, and Git](https://ashokfernandez.wordpress.com/2014/03/11/deploying-a-django-app-to-amazon-aws-with-nginx-gunicorn-git/)
+
 <hr>
 
 [Gevent tutorial](http://sdiehl.github.io/gevent-tutorial/)
