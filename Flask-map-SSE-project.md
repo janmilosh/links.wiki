@@ -10,6 +10,8 @@ Putting Server Side Events on the map with Flask
 
 [Simple Flask-SSE code example](http://mike.depalatis.net/flask-and-server-sent-events.html), [This project on github](https://github.com/mivade/flask-sse-demo/blob/master/sse.py)
 
+[Thirty minute app, deployed to EC2](https://github.com/jsh2134/thirty-min-app)
+
 <hr>
 
 [Gevent tutorial](http://sdiehl.github.io/gevent-tutorial/)
