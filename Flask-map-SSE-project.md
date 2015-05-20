@@ -14,6 +14,10 @@ Putting Server Side Events on the map with Flask
 
 [Deploying a Django app to Amazon AWS with Nginx, Gunicorn, and Git](https://ashokfernandez.wordpress.com/2014/03/11/deploying-a-django-app-to-amazon-aws-with-nginx-gunicorn-git/)
 
+[Build a Webserver on Amazon EC2](http://www.kmil.us/blog/2012/11/24/build-a-webserver-on-amazon-ec2/)
+
+[Dockerizing Flask With Compose and Machine - From Localhost to the Cloud](https://realpython.com/blog/python/dockerizing-flask-with-compose-and-machine-from-localhost-to-the-cloud/)
+
 <hr>
 
 [Gevent tutorial](http://sdiehl.github.io/gevent-tutorial/)
