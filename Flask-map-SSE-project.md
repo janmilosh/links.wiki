@@ -6,6 +6,8 @@ Putting Server Side Events on the map with Flask
 
 [Running Flask with Gunicorn: blog post](http://www.capsunlock.net/2011/04/running-flask-with-gunicorn.html)
 
+[How To Serve Flask Applications with Gunicorn and Nginx on Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-gunicorn-and-nginx-on-ubuntu-14-04)
+
 [Stack Overflow on running gevent in production](http://stackoverflow.com/questions/11017699/how-to-run-gevent-in-production)
 
 [Simple Flask-SSE code example](http://mike.depalatis.net/flask-and-server-sent-events.html), [This project on github](https://github.com/mivade/flask-sse-demo/blob/master/sse.py)
