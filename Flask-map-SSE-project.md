@@ -8,6 +8,8 @@ Putting Server Side Events on the map with Flask
 
 [How To Serve Flask Applications with Gunicorn and Nginx on Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-gunicorn-and-nginx-on-ubuntu-14-04)
 
+[How to Host Multiple Flask Apps on Digital Ocean](http://www.reddit.com/r/flask/comments/2v39a3/how_to_host_multiple_flask_apps_on_digital_ocean/)
+
 [Stack Overflow on running gevent in production](http://stackoverflow.com/questions/11017699/how-to-run-gevent-in-production)
 
 [Simple Flask-SSE code example](http://mike.depalatis.net/flask-and-server-sent-events.html), [This project on github](https://github.com/mivade/flask-sse-demo/blob/master/sse.py)
