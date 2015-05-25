@@ -50,6 +50,8 @@ Putting Server Side Events on the map with Flask
 
 [How to implement server push in flask framework?](http://peter-hoffmann.com/stackoverflow/12236019.html)
 
+[Python Patterns - Server-Sent Events](http://taoofmac.com/space/blog/2014/11/16/1940)
+
 [Chat application using Redis pubsub](https://github.com/jakubroztocil/chat)
 
 [Pushing updates in real-time with Server-Sent Events](http://www.eriwen.com/javascript/server-sent-events/), Ruby example, talks about problems with Heroku
