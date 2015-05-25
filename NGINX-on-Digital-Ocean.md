@@ -8,6 +8,8 @@ Create Ubuntu droplet.
 
 Clone project into remote server via ssh.
 
+https://segment.com/blog/2014-04-03-server-sent-events-the-simplest-realtime-browser-spec/
+
 ```
 # pip install requirements.txt
 ```
