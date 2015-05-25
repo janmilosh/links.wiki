@@ -17,3 +17,14 @@ http://stackoverflow.com/questions/13672743/eventsource-server-sent-events-throu
 ```
 # pip install requirements.txt
 ```
+
+```
+jan@sse-test:~$ cd /var
+jan@sse-test:/var$ cd log
+jan@sse-test:/var/log$ cd nginx
+-bash: cd: nginx: Permission denied
+jan@sse-test:/var/log$ sudo cat nginx/error.log
+2015/05/25 14:17:38 [emerg] 16200#0: directive "proxy_http_version" is not terminated by ";" in /etc/nginx/sites-enabled/sse_test:5
+```
+
+[nginx docs for config](http://nginx.org/en/docs/http/ngx_http_proxy_module.html)
