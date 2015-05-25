@@ -10,6 +10,10 @@ Clone project into remote server via ssh.
 
 https://segment.com/blog/2014-04-03-server-sent-events-the-simplest-realtime-browser-spec/
 
+http://stackoverflow.com/questions/13672743/eventsource-server-sent-events-through-nginx
+
+[A module for nginx](http://stackoverflow.com/questions/13672743/eventsource-server-sent-events-through-nginx)
+
 ```
 # pip install requirements.txt
 ```
