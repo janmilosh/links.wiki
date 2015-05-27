@@ -28,3 +28,5 @@ jan@sse-test:/var/log$ sudo cat nginx/error.log
 ```
 
 [nginx docs for config](http://nginx.org/en/docs/http/ngx_http_proxy_module.html)
+
+[How to Deploy Python WSGI Apps Using Gunicorn HTTP Server Behind Nginx](https://www.digitalocean.com/community/tutorials/how-to-deploy-python-wsgi-apps-using-gunicorn-http-server-behind-nginx)
