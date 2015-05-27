@@ -36,3 +36,5 @@ jan@sse-test:/var/log$ sudo cat nginx/error.log
 [Managing Gunicorn Processes With Supervisor](http://www.onurguzel.com/managing-gunicorn-processes-with-supervisor/)
 
 [Why wsgi won't work for streaming](https://code.google.com/p/gevent/issues/detail?id=4)
+
+[Why Nginx: in Gunicorn docs](http://gunicorn.org/#deployment)
