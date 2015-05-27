@@ -34,3 +34,5 @@ jan@sse-test:/var/log$ sudo cat nginx/error.log
 [Run Flask application with Nginx and Gunicorn: Stack Overflow](http://stackoverflow.com/questions/26939846/run-flask-application-with-nginx-and-gunicorn)
 
 [Managing Gunicorn Processes With Supervisor](http://www.onurguzel.com/managing-gunicorn-processes-with-supervisor/)
+
+[Why wsgi won't work for streaming](https://code.google.com/p/gevent/issues/detail?id=4)
