@@ -66,4 +66,8 @@ Putting Server Side Events on the map with Flask
 
 [Interesting D3.js map video](https://youtu.be/Dsxd8Yz3fmI)
 
+[Flask tutorial - Real Python](https://realpython.com/blog/python/flask-by-example-part-1-project-setup/#config-settings)
+
+[Explore Flask Book: Configuration](https://exploreflask.com/configuration.html)
+
 use ```curl -v``` to get headers
