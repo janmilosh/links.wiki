@@ -38,3 +38,5 @@ jan@sse-test:/var/log$ sudo cat nginx/error.log
 [Why wsgi won't work for streaming](https://code.google.com/p/gevent/issues/detail?id=4)
 
 [Why Nginx: in Gunicorn docs](http://gunicorn.org/#deployment)
+
+[Comparison of web servers for Python](https://www.digitalocean.com/community/tutorials/a-comparison-of-web-servers-for-python-based-web-applications)
