@@ -20,6 +20,10 @@ Quick Python (have hardcopy and pdf - iPad)
 
 [Django dumpdata and loaddata](https://coderwall.com/p/mvsoyg/django-dumpdata-and-loaddata)
 
+##### Recursion:
+
+https://programmingideaswithjake.wordpress.com/2014/12/27/double-duty-recursive-functions-in-python/
+
 ##### Subprocess module:
 
 https://www.youtube.com/watch?v=wbM-BkAqxWM
