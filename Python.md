@@ -6,6 +6,8 @@ https://www.youtube.com/watch?v=HTLu2DFOdTg
 
 http://www.diveintopython3.net/
 
+[Python Cookbook](http://chimera.labs.oreilly.com/books/1230000000393)
+
 ##### Books (purchased)
 
 Core Python Applications Programming: Edition 3 (have on Nook app - iPad)
