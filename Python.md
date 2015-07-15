@@ -4,6 +4,8 @@ https://www.youtube.com/watch?v=HTLu2DFOdTg
 
 ##### Online books:
 
+http://interactivepython.org/courselib/static/pythonds/index.html
+
 http://www.diveintopython3.net/
 
 [Python Cookbook](http://chimera.labs.oreilly.com/books/1230000000393)
