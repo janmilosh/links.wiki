@@ -30,6 +30,10 @@ https://programmingideaswithjake.wordpress.com/2014/12/27/double-duty-recursive-
 
 https://www.youtube.com/watch?v=wbM-BkAqxWM
 
+##### Big O cheatsheet:
+
+http://bigocheatsheet.com/
+
 ##### Pandas to optimize a road trip
 
 http://nbviewer.ipython.org/github/rhiever/Data-Analysis-and-Machine-Learning-Projects/blob/master/optimal-road-trip/Computing%20the%20optimal%20road%20trip%20across%20the%20U.S..ipynb
