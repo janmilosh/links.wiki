@@ -1,3 +1,5 @@
+https://github.com/splicers/sm-808
+
 https://github.com/preziotte/party-mode
 
 http://roadtolarissa.com/javascripts/posts/synthScale.js
