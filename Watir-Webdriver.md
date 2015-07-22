@@ -13,3 +13,5 @@ http://www.cheezyworld.com/2011/07/29/introducing-page-object-gem/
 https://leanpub.com/watirways/read#leanpub-auto-inspect
 
 https://jkotests.wordpress.com/2012/11/02/checking-for-an-element-exists-visible-present/
+
+https://github.com/watir/watir/wiki/Page-Elements
