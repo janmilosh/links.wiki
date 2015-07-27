@@ -7,3 +7,5 @@ http://roadtolarissa.com/javascripts/posts/synthScale.js
 http://www.soundjig.com/pages/soundfx/drums.html
 
 http://www.beatlab.com/
+
+http://stackoverflow.com/questions/10766538/play-mp3-file-with-javascript-onclick
