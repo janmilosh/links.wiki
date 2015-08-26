@@ -1,0 +1,1 @@
+http://blog.revolunet.com/blog/2014/02/14/angularjs-services-inheritance/
