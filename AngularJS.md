@@ -4,4 +4,4 @@ https://coderwall.com/p/p-glog/angularjs-using-trackby-with-filters-in-an-ng-rep
 
 http://stackoverflow.com/questions/14056874/how-to-emit-events-from-a-factory
 
-[slider](https://github.com/PopSugar/angular-slider)
+[Angular Slider](https://github.com/PopSugar/angular-slider)
