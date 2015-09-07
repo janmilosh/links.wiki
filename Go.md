@@ -1,6 +1,10 @@
 Documentation: http://golang.org/
 
-Set up project: https://golang.org/doc/code.html#GOPATH
+Set up project:
+
+- https://golang.org/doc/code.html#GOPATH
+
+- http://skife.org/golang/2013/03/24/go_dev_env.html
 
 ##### Online books:
 
